@@ -44,19 +44,11 @@
     }
     .app-header {
       display: flex;
+      flex-direction: column;
       align-items: center;
       gap: 1rem;
       margin-bottom: 1.5rem;
-      flex-wrap: wrap;
-      justify-content: center;
       text-align: center;
-    }
-    .app-icon {
-      width: 70px;
-      height: 70px;
-      border-radius: 18px;
-      box-shadow: 0 12px 18px -8px rgba(26, 59, 140, 0.4);
-      object-fit: cover;
     }
     .title-wrapper h1 {
       font-size: 1.8rem;
@@ -330,17 +322,19 @@
 <body>
   <div class="card">
     
-    <!-- Header with Logo -->
+    <!-- Header with Logo / Poster -->
     <div class="app-header">
-      <!-- Apna Logo Yahan Add Karein (GitHub par logo.png upload karke yahan naam likhein) -->
-      <img src="logo.png" alt="LoanVanta Pro Logo" class="app-icon" style="background:#573ff3; color:white; display:flex; align-items:center; justify-content:center; font-size:24px; font-weight:bold;">
+      <!-- Yahan aapki nayi image lag gayi hai -->
+      <div style="text-align: center; margin-bottom: 0.5rem; width: 100%;">
+        <img src="./logo.png" alt="LoanVanta Pro" style="width: 100%; max-width: 350px; border-radius: 20px; box-shadow: 0 10px 25px rgba(26, 59, 140, 0.2);">
+      </div>
       <div class="title-wrapper">
         <h1>LoanVanta Pro App</h1>
         <div class="subhead">Customer Care Helpline</div>
       </div>
     </div>
 
-    <!-- Helpline Highlight -->
+    <!-- Helpline Highlight (NUMBER YAHAN HAI) -->
     <div class="helpline-highlight">
       <div class="helpline-label"><i class="fas fa-headset"></i> Call & WhatsApp only</div>
       <div class="phone-number">
